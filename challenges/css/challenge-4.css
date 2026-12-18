@@ -1,0 +1,99 @@
+/* ---------- Variables ---------- */
+:root {
+    --color-primary: cornflowerblue;
+    --color-primary-dark: royalblue;
+    --color-card-bg: white;
+    --color-input-bg: #f9f1f1;
+    --color-text-muted: #808080;
+    --color-text-light: white;
+
+    --radius: 6px;
+    --font-main: Arial, Helvetica, sans-serif;
+    --font-serif: "Times New Roman", serif;
+}
+
+/* ---------- Layout ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-primary);
+    font-family: var(--font-main);
+}
+
+.layout-center {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ---------- Component: login-card ---------- */
+.login-card {
+    width: 320px;
+    padding: 20px 15px 50px 15px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+/* ---------- Component: login-title ---------- */
+.login-title h1 {
+    margin: 0 0 20px 0;
+    font-size: 36px;
+    color: var(--color-text-muted);
+}
+
+/* ---------- Component: login-form ---------- */
+.login-form input {
+    display: block;
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: var(--radius);
+    background-color: var(--color-input-bg);
+    font-size: 15px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 25px;
+    border: none;
+    border-radius: var(--radius);
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* ---------- Component: lost-password ---------- */
+.lost-password a {
+    color: #666;
+    text-decoration: underline;
+}
+
+/* ---------- Component: signup ---------- */
+.signup {
+    margin-top: 20px;
+    color: var(--color-text-light);
+    font-family: var(--font-serif);
+    font-size: 17px;
+}
+
+.signup a {
+    color: var(--color-text-light);
+}
